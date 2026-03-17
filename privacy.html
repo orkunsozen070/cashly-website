@@ -57,6 +57,18 @@
             font-weight: 500;
         }
         nav a:hover { color: white; }
+        .lang-switch {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.15);
+            padding: 5px 12px;
+            border-radius: 8px;
+            color: rgba(255,255,255,0.8);
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .lang-switch:hover { background: rgba(255,255,255,0.18); color: white; }
         .content {
             padding: 60px 0 80px;
         }
@@ -96,9 +108,10 @@
             <div class="logo-icon">C</div>
             <span class="logo-text">Cashly</span>
         </a>
-        <div style="display:flex;gap:20px;">
+        <div style="display:flex;gap:20px;align-items:center;">
             <a href="index.html">Ana Sayfa</a>
             <a href="support.html">Destek</a>
+            <a href="en/privacy.html" class="lang-switch">EN</a>
         </div>
     </nav>
 
