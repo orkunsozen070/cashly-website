@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikasi - Cashly</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+            background: #0C1B2A;
+            color: #F5F5F7;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 0;
+            max-width: 960px;
+            margin: 0 auto;
+            padding-left: 24px;
+            padding-right: 24px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #00B14F, #33C17A);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 800;
+            color: white;
+        }
+        .logo-text {
+            font-size: 22px;
+            font-weight: 700;
+            color: white;
+        }
+        nav a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        nav a:hover { color: white; }
+        .content {
+            padding: 60px 0 80px;
+        }
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: rgba(255,255,255,0.5);
+            font-size: 14px;
+            margin-bottom: 48px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            color: #33C17A;
+        }
+        p, li {
+            font-size: 15px;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 24px;
+            margin-bottom: 12px;
+        }
+        a { color: #33C17A; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">C</div>
+            <span class="logo-text">Cashly</span>
+        </a>
+        <div style="display:flex;gap:20px;">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="support.html">Destek</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="content">
+            <h1>Gizlilik Politikasi</h1>
+            <p class="subtitle">Son guncelleme: 17 Mart 2026</p>
+
+            <p>Cashly uygulamasini kullandiginiz icin tesekkur ederiz. Gizliliginiz bizim icin son derece onemlidir. Bu politika, uygulamamizin verilerinizi nasil isledigini aciklamaktadir.</p>
+
+            <h2>1. Toplanan Veriler</h2>
+            <p>Cashly, kullanicilarin finansal verilerini <strong>yalnizca cihazda ve kullanicinin kendi iCloud hesabinda</strong> saklar. Biz herhangi bir kisisel veri toplamiyoruz.</p>
+            <ul>
+                <li><strong>Finansal veriler</strong> (gelir, gider, butce, yatirim bilgileri): Yalnizca cihazinizda ve iCloud hesabinizda saklanir.</li>
+                <li><strong>Kimlik dogrulama</strong>: Apple Sign In veya Google Sign In kullanildiginda, yalnizca temel profil bilgileri (ad, e-posta) Firebase Authentication uzerinden islenir.</li>
+                <li><strong>Analitik</strong>: Firebase Analytics uzerinden anonim kullanim istatistikleri toplanabilir (ornegin ekran goruntulenmeleri).</li>
+            </ul>
+
+            <h2>2. Verilerin Kullanimi</h2>
+            <p>Toplanan veriler asagidaki amaclarla kullanilir:</p>
+            <ul>
+                <li>Uygulamanin temel islevlerini sunmak (finansal takip, butce yonetimi)</li>
+                <li>iCloud uzerinden cihazlar arasi senkronizasyon saglamak</li>
+                <li>Uygulama deneyimini iyilestirmek (anonim analitik)</li>
+            </ul>
+
+            <h2>3. Veri Paylasimi</h2>
+            <p>Kisisel verileriniz ucuncu taraflarla <strong>kesinlikle paylasilmaz ve satilmaz</strong>. Uygulama asagidaki ucuncu taraf hizmetlerini kullanir:</p>
+            <ul>
+                <li><strong>Firebase</strong> (Google): Kimlik dogrulama ve anonim analitik</li>
+                <li><strong>Apple iCloud</strong>: Veri senkronizasyonu (CloudKit)</li>
+                <li><strong>CoinGecko, Binance, Yahoo Finance API</strong>: Anlik fiyat bilgileri (kisisel veri gonderilmez)</li>
+            </ul>
+
+            <h2>4. Veri Guvenligi</h2>
+            <p>Verileriniz Apple'in CloudKit altyapisi ile sifrelenerek saklanir. Uygulama, biyometrik kilit (Face ID / Touch ID) ile korunabilir. Tum API iletisimi HTTPS uzerinden gerceklesir.</p>
+
+            <h2>5. Kullanici Haklari</h2>
+            <p>Istediginiz zaman:</p>
+            <ul>
+                <li>Uygulamayi silerek tum yerel verileri kaldirabilirsiniiz</li>
+                <li>iCloud ayarlarindan Cashly verilerini silebilirsiniz</li>
+                <li>Firebase hesabinizi kapatarak kimlik dogrulama verilerinizi silebilirsiniz</li>
+            </ul>
+
+            <h2>6. Cocuklarin Gizliligi</h2>
+            <p>Cashly, 13 yasindan kucuk cocuklara yonelik degildir ve bilerek cocuklardan veri toplamaz.</p>
+
+            <h2>7. Degisiklikler</h2>
+            <p>Bu gizlilik politikasi zaman zaman guncellenebilir. Onemli degisiklikler uygulama icinden bildirilecektir.</p>
+
+            <h2>8. Iletisim</h2>
+            <p>Gizlilik ile ilgili sorulariniz icin bize ulasabilirsiniz:</p>
+            <p><a href="mailto:orkunsozen070@gmail.com">orkunsozen070@gmail.com</a></p>
+        </div>
+    </div>
+</body>
+</html>
